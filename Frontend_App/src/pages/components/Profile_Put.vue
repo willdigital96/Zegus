@@ -294,7 +294,7 @@ export default {
             }
         },
         
-        async uploadProfilePicture(type) {
+        async uploadProfilePicture() {
             const fileInput = profile_jpg;
             const file = fileInput.files[0];
 
